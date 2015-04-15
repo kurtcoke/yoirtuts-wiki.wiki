@@ -15,7 +15,9 @@ This is just a short write up of how to do it. Use your brain and don't just cop
 
 # cd linux-3.2.68
 
-# patch -p1 < ../grsecurity-3.1-3.2.68-201503182213.patch
+# cd ..
+
+# patch -p1 < grsecurity-3.1-3.2.68-201503182213.patch
 
 # make menuconfig
 
