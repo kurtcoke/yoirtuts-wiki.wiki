@@ -1,3 +1,3 @@
 Welcome to the yoirtuts-wiki wiki!
 
-*[http://www.google.com google]
+I'll be using this till I got mediawiki on a VPS again. 
