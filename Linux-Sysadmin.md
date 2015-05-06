@@ -1,1 +1,1 @@
-[Locale Issue Debian Ubuntu](https://github.com/kurtcoke/yoirtuts-wiki/wiki/Locale-Issue-Ubuntu-Debian:)Stuff related to Linux System Administration
+[Locale Issue Debian Ubuntu](https://github.com/kurtcoke/yoirtuts-wiki/wiki/Locale-Issue-Ubuntu-Debian:)
