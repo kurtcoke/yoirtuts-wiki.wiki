@@ -9,3 +9,5 @@
 [OpenBSD on CF Very Good Guide](http://www.aetherwide.com/vignettes/20070604-1.html)
 
 [Another OpenBSD on CF Tutorial Very Good](http://philip.xinqu.net/cf.html)
+
+[Networking on the OpenBSD Host](http://eradman.com/posts/linuxvm-on-openbsd.html)
