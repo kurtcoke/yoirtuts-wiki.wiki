@@ -5,6 +5,7 @@
 
 
 ## Scripting and Analytics
+[Using ElasticSearch Script Filters](http://asquera.de/blog/2014-06-02/elasticsearch-script-filters/)
 
 
 ## Elasticsearch General
