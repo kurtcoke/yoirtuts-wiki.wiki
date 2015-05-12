@@ -15,3 +15,6 @@
 [Using Kibana For Business Intelligence](https://www.found.no/foundation/using-kibana-for-twitter-intelligence/)
 
 [ElasticSearch Monthly Challenge Using Python Wrapper API](http://engineroom.trackmaven.com/blog/first-monthly-challenge-elasticsearch/)
+
+
+[How To Crash ElasticSearch 6 Ways](https://www.found.no/foundation/crash-elasticsearch/)
