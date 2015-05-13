@@ -1,6 +1,10 @@
 ## Security
 [Scripting Security](https://www.elastic.co/blog/scripting-security)
 
+[ElasticHoney Elasticsearch Honeypot](https://github.com/jordan-wright/elastichoney)
+
+[60 Days of Watching Hackers Attack Elasticsearch](http://jordan-wright.github.io/blog/2015/05/11/60-days-of-watching-hackers-attack-elasticsearch/)
+
 ## Configuration
 
 
