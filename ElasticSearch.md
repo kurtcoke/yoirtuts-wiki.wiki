@@ -14,6 +14,8 @@
 
 [Using Kibana For Business Intelligence](https://www.found.no/foundation/using-kibana-for-twitter-intelligence/)
 
+[Twitter Sentiment Python Docker ElasticSearch Kibana](https://realpython.com/blog/python/twitter-sentiment-python-docker-elasticsearch-kibana/)
+
 [ElasticSearch Monthly Challenge Using Python Wrapper API](http://engineroom.trackmaven.com/blog/first-monthly-challenge-elasticsearch/)
 
 
