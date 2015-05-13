@@ -20,3 +20,7 @@
 
 
 [How To Crash ElasticSearch 6 Ways](https://www.found.no/foundation/crash-elasticsearch/)
+
+
+## Scaling Elasticsearch
+[Scaling Elasticsearch to Hundreds of Developers](http://engineeringblog.yelp.com/2014/11/scaling-elasticsearch-to-hundreds-of-developers.html)
