@@ -1,4 +1,4 @@
-## Privilege Escapation
+## Privilege Escalation
 
 
 
