@@ -1,0 +1,55 @@
+This does not seem to be setup yet.  You can have notifications emailed to you by logwatch.
+
+Read through this: 
+[https://help.ubuntu.com/community/Logwatch Logwatch from :Ubuntu Wiki]
+
+Some of the info in this guide is copied directly from info on the Ubuntu wiki.
+
+"
+Create a directory the Logwatch package in the repositories currently does not create, but is required for proper operation: "
+Don't follow these instructions.  Logwatch is not configured to delete the folders it creates in /var/cacche/logwatch.
+
+Instead change the TmpDir to /tmp in logwatch.conf
+<pre>
+# /etc/logwatch/conf/logwatch.conf
+#TmpDir = /var/cache/logwatch
+TmpDir = /tmp
+</pre>
+The /tmp directory is cleared on a regular basis:(See the links for more info)
+[http://askubuntu.com/questions/380238/how-to-clean-tmp How-to-clean-tmp]
+[http://askubuntu.com/questions/20783/how-is-the-tmp-directory-cleaned-up How-The-Temp-Dir-Is-Cleared]
+
+
+"Configuration shouldn't be edited in the install directory (/usr/share/logwatch). Copy logwatch.conf to /etc/logwatch before editing: "
+<pre>
+$ sudo cp /usr/share/logwatch/default.conf/logwatch.conf /etc/logwatch/conf/
+</pre>
+
+
+To have notifications emailed to you by logwatch:
+
+<pre>
+$ sudo vim /etc/logwatch/conf/logwatch.conf
+</pre>
+
+<pre>
+# Replace Root with your own Email address.
+MailTo = root
+</pre>
+
+
+Here is a very easy to follow guide on the topic:
+[https://www.digitalocean.com/community/articles/how-to-install-and-use-logwatch-log-analyzer-and-reporter-on-a-vps Install and Configure Logwatch]
+
+For lots of defail in the configuration:
+<pre>
+# logwatch.conf
+Detail = High
+</pre>
+
+For Ubuntu Systems with Apache:
+
+<pre>
+$ sudo cp /usr/share/logwatch/default.conf/logfiles/combined.log /etc/logwatch/conf/logfiles/
+$ sudo cp /usr/share/logwatch/default.conf/logfiles/http.conf /etc/logwatch/conf/logfiles/
+</pre>
