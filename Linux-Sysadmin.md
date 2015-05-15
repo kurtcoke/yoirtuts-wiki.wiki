@@ -1,1 +1,0 @@
-[Locale Issue Debian Ubuntu](https://github.com/kurtcoke/yoirtuts-wiki/wiki/Locale-Issue-Ubuntu-Debian:)
