@@ -1,3 +1,7 @@
 
 *[https://github.com/kurtcoke/yoirtuts-wiki/wiki/Locale-Issue-Ubuntu-Debian Locale Issue Ubuntu Debian]
 *[https://github.com/kurtcoke/yoirtuts-wiki/wiki/Configure-Logwatch-for-Email-Notifications Email Notifications with Logwatch]
+*[http://www.reddit.com/r/linuxadmin/comments/2987ee/how_do_you_do_doreleaseupgrade_on_ubuntu/ do-release-upgrade Ubuntu]
+*[https://help.ubuntu.com/10.04/serverguide/NTP.html Automatically Set Time Ubuntu NTP]
+*[http://www.linuxtopia.org/online_books/linux_administrators_security_guide/10_Linux_Attack_Detection.html Linux Attack Detection]
+*[http://www.krizna.com/ubuntu/setup-mail-server-ubuntu-14-04/ Setup Mail Server on Ubuntu 14.04 PostFix Dovecot]
