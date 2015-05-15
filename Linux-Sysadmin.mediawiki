@@ -8,3 +8,4 @@
 *[https://sealedabstract.com/code/nsa-proof-your-e-mail-in-2-hours/ NSA Proof your Email: Easy To Follow Email Server Setup Guide]
 *[https://github.com/kurtcoke/yoirtuts-wiki/wiki/RAID-Disc-Scrubbing Raid Disc Scrubbing]
 *[https://github.com/kurtcoke/yoirtuts-wiki/wiki/Boot-Full-and-Apt-Not-Working Boot Full and Apt Not Working]
+*[https://github.com/kurtcoke/yoirtuts-wiki/wiki/Check-Reverse-DNS Check Reverse DNS]
