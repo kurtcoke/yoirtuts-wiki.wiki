@@ -1,0 +1,27 @@
+* [https://library.linode.com/securing-your-server Basic Guide To Setting Up Iptables]
+* [http://serverfault.com/questions/451104/how-do-you-test-iptables-rules-to-prevent-remote-lockout-and-check-matches How do you test iptables rules to prevent remote lockout and check matches]
+* [https://help.ubuntu.com/community/IptablesHowTo Basic Iptables HowTo]
+
+* [http://serverfault.com/questions/246829/is-it-enough-adding-iptables-rules-without-restart Adding Rules Without Restart Prevent Lockout]
+
+"You can alternatively use iptables-apply -t 30 iptables_rules. iptables-apply will wait for you to positively confirm the applied rules, and if after 30 seconds you don't reply, it will revert to the previous rules. –"
+<pre>
+# iptables-apply -t 30 /etc/iptables.rules
+</pre>
+
+
+Man page for Iptables Apply: A safer way to apply remote iptables Rules:
+
+* [http://porklips.org/cgi-bin/man/man2html?8+iptables-apply iptables-apply man page]
+
+
+
+Port scan your Linux Box:
+
+<pre>
+$ nmap -p 0-65535 -PN <ip or domain name>
+
+e.g
+
+$ nmap -p 0-65535 -PN site.com
+</pre>
