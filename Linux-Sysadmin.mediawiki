@@ -1,2 +1,2 @@
-[Locale Issue Debian Ubuntu](https://github.com/kurtcoke/yoirtuts-wiki/wiki/Locale-Issue-Ubuntu-Debian:)
+[Locale Issue Debian Ubuntu](https://github.com/kurtcoke/yoirtuts-wiki/wiki/Locale-Issue-Ubuntu-Debian)
 *[https://github.com/kurtcoke/yoirtuts-wiki/wiki/Configure-Logwatch-for-Email-Notifications Email Notifications with Logwatch]
