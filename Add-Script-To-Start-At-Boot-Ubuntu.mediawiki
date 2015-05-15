@@ -1,0 +1,12 @@
+See this link:
+*[http://askubuntu.com/questions/335242/how-to-install-an-init-d-script-in-ubuntu How to install an init.d script]
+
+<pre>
+$ sudo chmod +x /etc/init.d/celeryd
+$ sudo chown root:root /etc/init.d/celeryd
+</pre>
+Once you have installed that, you can set it to start automatically on boot with:
+<pre>
+$ sudo update-rc.d celeryd defaults
+$ sudo update-rc.d celeryd enable
+</pre>
