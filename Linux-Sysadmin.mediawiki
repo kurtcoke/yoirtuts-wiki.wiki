@@ -12,3 +12,4 @@
 *[https://github.com/kurtcoke/yoirtuts-wiki/wiki/Iptables-Basics-And-Apply-Rules-Without-Remote-Lockout Iptables Basics and Apply Rules Without Remote Lockout]
 *[https://github.com/kurtcoke/yoirtuts-wiki/wiki/Add-Script-To-Start-At-Boot-Ubuntu Add Script To Start at Boot Ubuntu]
 *[https://github.com/kurtcoke/yoirtuts-wiki/wiki/TripeWire-Update-Tripwire-Database-After-OS-Update Tripwire Update Tripwire Database After Os Update]
+*[https://github.com/kurtcoke/yoirtuts-wiki/wiki/Testing-PostFix-From-the-Commandline Testing PostFix From the Commandline]
