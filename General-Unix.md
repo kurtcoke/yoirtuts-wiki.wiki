@@ -5,3 +5,10 @@
 
 
 [Best Practices Chroot](http://unixwiz.net/techtips/chroot-practices.html)
+
+## Sudo 
+[Sudo You're Doing it Wrong](https://www.youtube.com/watch?v=o0purspHg-o)
+
+## WildCards
+[Unix WildCards Gone Wild](http://www.defensecode.com/public/DefenseCode_Unix_WildCards_Gone_Wild.txt)
+[Exploiting Wildcards](https://dicesoft.net/projects/wildcard-code-execution-exploit.htm)
