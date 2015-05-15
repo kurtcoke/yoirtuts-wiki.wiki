@@ -9,3 +9,5 @@
 *[https://github.com/kurtcoke/yoirtuts-wiki/wiki/RAID-Disc-Scrubbing Raid Disc Scrubbing]
 *[https://github.com/kurtcoke/yoirtuts-wiki/wiki/Boot-Full-and-Apt-Not-Working Boot Full and Apt Not Working]
 *[https://github.com/kurtcoke/yoirtuts-wiki/wiki/Check-Reverse-DNS Check Reverse DNS]
+*[https://github.com/kurtcoke/yoirtuts-wiki/wiki/Iptables-Basics-And-Apply-Rules-Without-Remote-Lockout Iptables Basics and Apply Rules Without Remote Lockout]
+*[https://github.com/kurtcoke/yoirtuts-wiki/wiki/Add-Script-To-Start-At-Boot-Ubuntu Add Script To Start at Boot Ubuntu]
