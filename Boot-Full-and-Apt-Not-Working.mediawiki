@@ -1,0 +1,35 @@
+If you are having the problem where /boot is 100% full and apt gives warnings about unmet dependencies
+as described here:
+
+*[http://askubuntu.com/questions/171209/my-boot-partition-hit-100-and-now-i-cant-upgrade-cant-remove-old-kernels-to Ubuntu Forum]
+
+
+View your kernel being used:
+
+<pre>
+$ uname -r
+</pre>
+Then find all the unused kernels:
+
+<pre>
+$dpkg --list | grep linux-image
+</pre>
+
+And remove them one by one with:
+<pre>
+$ sudo dpkg -r <image name>
+
+$ sudo dpkg -r linux-image-3.2.0-26-generic-pae
+</pre>
+
+Fix issues with apt-get:
+<pre>
+$ sudo apt-get -f install
+</pre>
+
+
+
+Remember to run update grub:
+<pre>
+$ sudo update-grub
+</pre>
