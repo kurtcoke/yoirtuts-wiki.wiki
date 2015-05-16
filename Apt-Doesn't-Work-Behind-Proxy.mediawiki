@@ -1,0 +1,6 @@
+*[http://askubuntu.com/questions/416937/apt-get-doesnt-work-behind-a-proxy apt-get behind proxy]
+
+Put this /etc/apt/apt.conf
+<pre>
+Acquire::http::Proxy "http://proxy.mycompany.com:80";
+</pre>
