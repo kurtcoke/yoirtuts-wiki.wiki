@@ -15,3 +15,4 @@
 *[https://github.com/kurtcoke/yoirtuts-wiki/wiki/Testing-PostFix-From-the-Commandline Testing PostFix From the Commandline]
 *[https://github.com/kurtcoke/yoirtuts-wiki/wiki/Apt-Doesn't-Work-Behind-Proxy Apt Doesnt Work Behind Proxy]
 *[https://github.com/kurtcoke/yoirtuts-wiki/wiki/Iptables-Template Iptables Basic Template]
+*[https://github.com/kurtcoke/yoirtuts-wiki/wiki/Searching-For-Linux-Rootkits-with-Rkhunter Searching for Linux Rootkits with Rkhunter]
