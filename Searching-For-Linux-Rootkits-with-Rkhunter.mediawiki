@@ -1,0 +1,28 @@
+RKHunter aka RootKitHunter
+
+*[https://help.ubuntu.com/community/RKhunter RKhunter Howto On Ubuntu Documentaion]
+
+*[http://xmodulo.com/how-to-scan-linux-for-rootkits.html How to scan Linux for Rootkits with Rkhunter]
+
+First Install:
+<pre>
+ $ sudo apt-get install rkhunter 
+
+</pre>
+
+Update the file properties database, will need to run this everytime you install new software or do updates:
+<pre>
+$ sudo rkhunter --propupd
+</pre>
+
+
+See the rkhunter version and check for new version:
+<pre>
+$ sudo rkhunter --versioncheck
+</pre>
+
+
+Run checkall:
+<pre>
+$ sudo rkhunter --checkall
+</pre>
