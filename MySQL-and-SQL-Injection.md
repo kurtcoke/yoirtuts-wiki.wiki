@@ -1,5 +1,5 @@
 ## Privilege Escalation
-*[https://www.defcon.org/images/defcon-17/dc-17-presentations/muhaimin_dzulfakar/defcon-17-muhaimin_dzulfakar-adv_mysql-wp.pdf Advanced MySQL Exploitation]
+*[Advanced MySQL Exploitation](https://www.defcon.org/images/defcon-17/dc-17-presentations/muhaimin_dzulfakar/defcon-17-muhaimin_dzulfakar-adv_mysql-wp.pdf) 
 
 
 
