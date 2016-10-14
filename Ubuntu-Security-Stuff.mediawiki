@@ -1,0 +1,4 @@
+
+*[http://askubuntu.com/questions/194/how-can-i-install-just-security-updates-from-the-command-line Ask Ubuntu Security Updates From Commandline]
+*[http://serverfault.com/questions/270260/how-do-you-use-apt-get-to-only-install-critical-security-updates-on-ubuntu How to Use Apt-get update only install Security Updates Commandline Ubuntu]
+*[http://www.reddit.com/r/linuxadmin/comments/3aouf6/how_do_you_handle_aptget_upgrade_on_your_servers/ Reddit Question how to handle updates and Security Updates]
